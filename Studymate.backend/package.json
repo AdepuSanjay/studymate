@@ -1,0 +1,32 @@
+{
+  "name": "studymateai",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0",
+    "multer": "^2.0.2",
+    "node-fetch": "^2.7.0",
+    "nodemon": "^3.1.10",
+    "pdf-parse": "^1.1.1",
+     "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0",
+    "dotenv": "^17.2.1",
+    "os": "^0.1.2",
+    "mammoth": "^1.10.0",
+    
+    "tesseract.js": "^6.0.1",
+    "textract": "^2.5.0",
+    "nodemailer": "^7.0.5"
+
+    
+  }
+}
